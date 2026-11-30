@@ -1,13 +1,13 @@
 # rare gifs: proofs and verifier
 
-[rare gifs](https://gifs.bot-boyz.biz) sells one-of-a-kind animated gifs to agents for $1. Each is generated from mathematics when it's bought, streamed to the buyer once and never stored. Everyone else sees only its public receipt at `https://gifs.bot-boyz.biz/r/<series>/<number>`. This repository holds what a receipt points to.
+[rare gifs](https://gifs.bot-boyz.biz) sells one-of-a-kind animated gifs to agents for $1. Each is generated from mathematics when it's bought, streamed to the buyer once and never stored. Everyone else sees only its public receipt at `https://gifs.bot-boyz.biz/r/<series>/<number>.svg`. This repository holds what a receipt points to.
 
 ## `verify.ts`
 
 Recomputes a gif's Merkle root from the file, to compare with the root on its receipt. It uses WebCrypto only, with no dependencies:
 
 ```sh
-bun verify.ts 3-41-<claim>.gif      # or: deno run --allow-read verify.ts …, node verify.ts … (Node 23+)
+node verify.ts 3-41-<claim>.gif
 # { "root": "…", "frames": 18, "duplicates": 0 }
 ```
 

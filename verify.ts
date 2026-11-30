@@ -1,5 +1,5 @@
 // Recomputes a rare gif's Merkle root from the file, to check it against the root on its receipt
-// (https://gifs.bot-boyz.biz/r/<series>/<no>). Standalone: WebCrypto only, so `bun verify.ts my.gif`, `deno run
+// (https://gifs.bot-boyz.biz/r/<series>/<no>.svg). Standalone: WebCrypto only, so `bun verify.ts my.gif`, `deno run
 // --allow-read verify.ts my.gif` or `node verify.ts my.gif` (Node 23+) all run it.
 //
 // The root is RFC 6962's Merkle tree hash over the gif's leaves in order: the header (every byte before the first
