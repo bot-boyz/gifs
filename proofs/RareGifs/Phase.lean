@@ -3,7 +3,7 @@ The loop's phase, as every TypeScript family computes it (src/art/family.ts `pha
 2πk/n. Read as an angle (every family's maths is 2π-periodic in it), no two frames of a loop share a phase, and a point
 carried once round a circle of nonzero radius by it never comes back to the same place within the loop.
 -/
-import Mathlib
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Angle
 
 noncomputable section
 
